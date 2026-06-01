@@ -1,0 +1,373 @@
+[
+    {
+        "eventType": "SESSION",
+        "trackId": 1,
+        "firstSeen": 0.03336666666666667,
+        "lastSeen": 3.5035000000000003,
+        "duration": 3.47
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 2,
+        "firstSeen": 0.5338666666666667,
+        "lastSeen": 2.0687333333333333,
+        "duration": 1.53
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 3,
+        "firstSeen": 0.9342666666666667,
+        "lastSeen": 12.545866666666667,
+        "duration": 11.61
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 4,
+        "firstSeen": 2.135466666666667,
+        "lastSeen": 2.4024,
+        "duration": 0.27
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 5,
+        "firstSeen": 14.314300000000001,
+        "lastSeen": 19.686333333333334,
+        "duration": 5.37
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 6,
+        "firstSeen": 21.388033333333333,
+        "lastSeen": 39.305933333333336,
+        "duration": 17.92
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 7,
+        "firstSeen": 27.427400000000002,
+        "lastSeen": 28.495133333333335,
+        "duration": 1.07
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 8,
+        "firstSeen": 29.229200000000002,
+        "lastSeen": 31.765066666666666,
+        "duration": 2.54
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 9,
+        "firstSeen": 29.229200000000002,
+        "lastSeen": 29.462766666666667,
+        "duration": 0.23
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 10,
+        "firstSeen": 29.496133333333333,
+        "lastSeen": 64.06400000000001,
+        "duration": 34.57
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 11,
+        "firstSeen": 31.197833333333335,
+        "lastSeen": 33.06636666666667,
+        "duration": 1.87
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 12,
+        "firstSeen": 33.09973333333333,
+        "lastSeen": 35.00163333333333,
+        "duration": 1.9
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 13,
+        "firstSeen": 33.1331,
+        "lastSeen": 33.166466666666665,
+        "duration": 0.03
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 14,
+        "firstSeen": 48.314933333333336,
+        "lastSeen": 49.749700000000004,
+        "duration": 1.43
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 15,
+        "firstSeen": 48.715333333333334,
+        "lastSeen": 51.785066666666665,
+        "duration": 3.07
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 16,
+        "firstSeen": 48.715333333333334,
+        "lastSeen": 49.015633333333334,
+        "duration": 0.3
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 17,
+        "firstSeen": 49.5495,
+        "lastSeen": 50.1501,
+        "duration": 0.6
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 18,
+        "firstSeen": 50.5505,
+        "lastSeen": 53.353300000000004,
+        "duration": 2.8
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 19,
+        "firstSeen": 54.788066666666666,
+        "lastSeen": 56.79006666666667,
+        "duration": 2.0
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 20,
+        "firstSeen": 59.99326666666667,
+        "lastSeen": 61.2612,
+        "duration": 1.27
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 21,
+        "firstSeen": 62.42903333333334,
+        "lastSeen": 65.13173333333333,
+        "duration": 2.7
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 22,
+        "firstSeen": 62.896166666666666,
+        "lastSeen": 63.430033333333334,
+        "duration": 0.53
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 23,
+        "firstSeen": 64.5645,
+        "lastSeen": 67.2672,
+        "duration": 2.7
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 24,
+        "firstSeen": 64.9649,
+        "lastSeen": 65.43203333333334,
+        "duration": 0.47
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 25,
+        "firstSeen": 71.43803333333334,
+        "lastSeen": 81.74833333333333,
+        "duration": 10.31
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 26,
+        "firstSeen": 74.3743,
+        "lastSeen": 75.70896666666667,
+        "duration": 1.33
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 27,
+        "firstSeen": 84.15073333333333,
+        "lastSeen": 87.1871,
+        "duration": 3.04
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 28,
+        "firstSeen": 92.29220000000001,
+        "lastSeen": 92.29220000000001,
+        "duration": 0.0
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 29,
+        "firstSeen": 92.55913333333334,
+        "lastSeen": 94.06063333333333,
+        "duration": 1.5
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 30,
+        "firstSeen": 93.72696666666667,
+        "lastSeen": 95.06163333333333,
+        "duration": 1.33
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 31,
+        "firstSeen": 94.62786666666666,
+        "lastSeen": 97.06363333333333,
+        "duration": 2.44
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 32,
+        "firstSeen": 95.16173333333333,
+        "lastSeen": 97.43066666666667,
+        "duration": 2.27
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 33,
+        "firstSeen": 97.03026666666666,
+        "lastSeen": 97.2972,
+        "duration": 0.27
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 34,
+        "firstSeen": 97.23046666666667,
+        "lastSeen": 97.36393333333334,
+        "duration": 0.13
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 35,
+        "firstSeen": 100.6005,
+        "lastSeen": 105.13836666666667,
+        "duration": 4.54
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 36,
+        "firstSeen": 102.03526666666667,
+        "lastSeen": 111.6115,
+        "duration": 9.58
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 37,
+        "firstSeen": 105.23846666666667,
+        "lastSeen": 105.27183333333333,
+        "duration": 0.03
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 38,
+        "firstSeen": 105.23846666666667,
+        "lastSeen": 105.27183333333333,
+        "duration": 0.03
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 39,
+        "firstSeen": 105.87243333333333,
+        "lastSeen": 106.57313333333333,
+        "duration": 0.7
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 40,
+        "firstSeen": 131.36456666666666,
+        "lastSeen": 132.76596666666666,
+        "duration": 1.4
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 41,
+        "firstSeen": 132.4323,
+        "lastSeen": 133.2331,
+        "duration": 0.8
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 42,
+        "firstSeen": 136.97016666666667,
+        "lastSeen": 139.7396,
+        "duration": 2.77
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 43,
+        "firstSeen": 137.40393333333333,
+        "lastSeen": 137.77096666666668,
+        "duration": 0.37
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 44,
+        "firstSeen": 137.8377,
+        "lastSeen": 137.87106666666668,
+        "duration": 0.03
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 45,
+        "firstSeen": 138.77196666666666,
+        "lastSeen": 138.87206666666668,
+        "duration": 0.1
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 46,
+        "firstSeen": 139.57276666666667,
+        "lastSeen": 140.57376666666667,
+        "duration": 1.0
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 47,
+        "firstSeen": 140.70723333333333,
+        "lastSeen": 142.17536666666666,
+        "duration": 1.47
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 48,
+        "firstSeen": 143.6435,
+        "lastSeen": 144.5444,
+        "duration": 0.9
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 49,
+        "firstSeen": 144.07726666666667,
+        "lastSeen": 144.7446,
+        "duration": 0.67
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 50,
+        "firstSeen": 145.01153333333335,
+        "lastSeen": 146.67986666666667,
+        "duration": 1.67
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 51,
+        "firstSeen": 146.67986666666667,
+        "lastSeen": 146.9468,
+        "duration": 0.27
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 52,
+        "firstSeen": 147.2471,
+        "lastSeen": 147.6475,
+        "duration": 0.4
+    },
+    {
+        "eventType": "SESSION",
+        "trackId": 53,
+        "firstSeen": 147.4473,
+        "lastSeen": 147.81433333333334,
+        "duration": 0.37
+    }
+]
